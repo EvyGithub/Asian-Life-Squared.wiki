@@ -3,7 +3,7 @@ I'm not even sure if this page is useful or not.
 
 Anyway, here's how to run the file. Beginner instructions provided.
 
-1. Download the `.py` file from the "Code" tab.
+1. Download the `.py` file from the "Code" tab. It's recommended to download the latest one.
 2. Now, you should probably install Python. Head over to [this link](https://python.org) and download the latest release of Python.
 3. Install Python. Wait until it's done.
 4. Search up "IDLE" on your computer.
